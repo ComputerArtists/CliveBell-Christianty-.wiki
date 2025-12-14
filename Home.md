@@ -10,7 +10,7 @@ Eine Sammlung von vier animierten, neon-leuchtenden Processing-Sketchen mit zent
 2. **[Ichthys Radians.pde](IchthysRadians.pde)**  
    Der klassische Ichthys-Fisch als ultra-helles Neon-Symbol, das durch ein dunkles "Meer" schwimmt, umgeben von dezenten pastellfarbenen Blasen.
 
-3. **Corona Spinarum Radians.pde**  
+3. **[Corona Spinarum Radians.pde](CoronaSpinarumRadians.pde)**  
    Eine langsam rotierende Dornenkrone mit detaillierten Dornen, intensivem Glow und einem strahlenden Kreuz im Zentrum.
 
 4. **Resurrectio Radians.pde**  
