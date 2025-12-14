@@ -32,5 +32,32 @@ Das Kreuz ist nicht nur ein historisches Symbol des Leidens, sondern vor allem d
 
 Dieser Sketch ist der ruhende Pol der gesamten Serie. Von hier aus gehen wir weiter zum Fisch, zur Dornenkrone und schließlich zur Auferstehung.
 
-Wenn du bereit bist, gehen wir als Nächstes zu **Ichthys Radians.pde**.  
-Oder möchtest du noch tiefer in Gloria Crucis eintauchen (z. B. Code-Erklärung, Varianten, Tipps zum Anpassen)?
+Das Kreuz Jesu:
+
+[Das wahre Kreuz - Erzbistum München](https://www.erzbistum-muenchen.de/pfarrei/pv-taufkirchen/Spiritualitaet/das-wahre-kreuz/113404)
+
+[4. Das Geheimnis Gottes im Kreuz Jesu](https://bibliographie.uni-tuebingen.de/xmlui/bitstream/handle/10900/135616/Soeding_103.pdf?sequence=1)
+
+[Kreuzerhöhung - Katholisch-Theologische Fakultät](https://www.kath.ruhr-uni-bochum.de/imperia/md/content/nt/nt/dasjohannesevangelium/kreuzerh__hungjoh.pdf)
+
+Kreuze in der Kunst:
+
+[KREUZESDARSTELLUNGEN IN DER KUNST](http://archiv.gym-hartberg.ac.at/schule/images/stories/Religion/themen_matura/09_Kreuz_Kunst.pdf)
+
+[Kreuz und Gekreuzigter in der europäischen Kunstgeschichte ...](https://www.ev-akademie-boll.de/fileadmin/res/otg/641505-Smitmans.pdf)
+
+[Das Kreuz mit der Kunst. Bildende Kunst und Religion in der ...](https://www.theo-web.de/zeitschrift/ausgabe-2013-01/10.pdf)
+
+Kreuz bei Wassily Kandinsky:
+
+[Weißes Kreuz - Wassily Kandinsky als Kunstdruck oder Gemälde.](https://www.kunstkopie.de/a/wassily-kandinsky/weieskreuz.html)
+
+[Kreuzform. - Wassily Kandinsky als Kunstdruck oder Gemälde.](https://www.kunstkopie.de/a/wassily-kandinsky/kreuzform.html)
+
+[Gekreuzigter Christus von Wassily Kandinsky: Kunstdruck](https://www.meisterdrucke.com/kunstdrucke/Wassily-Kandinsky/890571/Gekreuzigter-Christus.html)
+
+Kreuz bei Heinz Mack:
+
+[Die Magie des Lichts: "Blaues Kreuz" von Heinz Mack - Singulart](https://www.singulart.com/blog/de/2019/11/19/die-magie-des-lichts-blaues-kreuz-von-heinz-mack/?srsltid=AfmBOophKlwW4QwBVfLZpP9Jb0f59S92LZAKSGDIt96BV3d1_O9_IiSN)
+
+[Ein Kreuz von Heinz Mack für die Kapelle am früheren Marianum ...](https://rp-online.de/nrw/staedte/neuss/ein-kreuz-von-heinz-mack-fuer-die-kapelle-am-frueheren-marianum-neuss_aid-36865761)
