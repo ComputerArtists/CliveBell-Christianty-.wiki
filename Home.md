@@ -7,7 +7,7 @@ Eine Sammlung von vier animierten, neon-leuchtenden Processing-Sketchen mit zent
 1. **[Gloria Crucis.pde](GloriaCrucis.pde)**  
    Ein majestätisches, pulsierendes Kreuz mit mehrschichtigem Glow, rotierender Aura und radialen Lichtstrahlen.
 
-2. **Ichthys Radians.pde**  
+2. **[Ichthys Radians.pde](IchthysRadians.pde)**  
    Der klassische Ichthys-Fisch als ultra-helles Neon-Symbol, das durch ein dunkles "Meer" schwimmt, umgeben von dezenten pastellfarbenen Blasen.
 
 3. **Corona Spinarum Radians.pde**  
