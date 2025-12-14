@@ -13,7 +13,7 @@ Eine Sammlung von vier animierten, neon-leuchtenden Processing-Sketchen mit zent
 3. **[Corona Spinarum Radians.pde](CoronaSpinarumRadians.pde)**  
    Eine langsam rotierende Dornenkrone mit detaillierten Dornen, intensivem Glow und einem strahlenden Kreuz im Zentrum.
 
-4. **Resurrectio Radians.pde**  
+4. **[Resurrectio Radians.pde](ResurrectioRadians.pde)**  
    Symbolische Auferstehungsszene: Ein leuchtendes Kreuz, aus dem Partikel und Licht emporsteigen – Triumph des Lebens über den Tod.
 
 ## Features (gemeinsam für alle Skripte)
